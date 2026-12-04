@@ -1,0 +1,62 @@
+{
+ "sku": "CAIN-A75-073",
+ "product": "Industrial Knowledge Review",
+ "status": "DELIVERABLE",
+ "evidence_class": "PROPOSED",
+ "parent_bundle": "agentic-75-products-2026-11-12",
+ "parent_bundle_seal": null,
+ "parent_bundle_note": "The Agentic-75 bundle predates the current OMEGA seal scheme and is not in the public seal index; the evidence here is the signed sample, not a sealed corpus bundle.",
+ "sample_verifier": {
+  "exit": 0,
+  "out": "VERDICT: VERIFIED (CAIN-A75-073, 1 record(s), verdicts ['SOUND'])\n",
+  "argv": [
+   "verify_offline.py",
+   "run.json",
+   "--pinned-key",
+   "<public_key.txt>"
+  ]
+ },
+ "files": [
+  {
+   "file": "sample/findings.json",
+   "sha256": "61fdde120647a50d59937c32c6229e39266ae989b5a9bc395e0cd7ba67a236e9",
+   "bytes": 15902
+  },
+  {
+   "file": "sample/manifest.json",
+   "sha256": "da6d55f1a10cee3641382138ba4a3d97fabd23f58886b8a920eb5046e279d17c",
+   "bytes": 746
+  },
+  {
+   "file": "sample/report.md",
+   "sha256": "00d279239e48f95656e64da86f4862e39ceb810677e15f3ba0425e648c62c6e6",
+   "bytes": 2249
+  },
+  {
+   "file": "sample/signed-sample/manifest.json",
+   "sha256": "7b59532939ce85765a0acd21896c1dae9207086d73a6f12609cbae42a30c572c",
+   "bytes": 551
+  },
+  {
+   "file": "sample/signed-sample/public_key.txt",
+   "sha256": "7f066099ea4eed1b02a8a03a6bf0aa2ad6ffe0a9c06f2767d551ff2205c69d1a",
+   "bytes": 45
+  },
+  {
+   "file": "sample/signed-sample/report.md",
+   "sha256": "25d2ab6d3da2869a14931ed9119b00213dc330870bf4ac28cfa0bc05741a19ce",
+   "bytes": 1167
+  },
+  {
+   "file": "sample/signed-sample/run.json",
+   "sha256": "b68b47c87770af1f88fd88a691078e4732f0143f79f3306916145406da27520c",
+   "bytes": 10993
+  },
+  {
+   "file": "sample/signed-sample/verify_offline.py",
+   "sha256": "0d12651d735461c8b0d8f4c6fe8edb65278d5c833fe0f6b619f5b3b3bc527eb0",
+   "bytes": 11307
+  }
+ ],
+ "verify_command": "cd sample/signed-sample && python3 -I verify_offline.py run.json --pinned-key $(cat public_key.txt)"
+}
